@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Icon?
+
+# Project Specific - Video/Image Organizer
+*.db
+*.log
+cookies.txt
+config_local.json
+test_output/
+output/
+.downloaded_archive.txt
+
+# Model Cache (large files)
+.cache/
+models/
+*.pth
+
+# Sensitive
+.env
+secrets.json
+credentials.json
+
+# Temporary
+*.tmp
+temp/

@@ -1,0 +1,86 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# VIDEO ORGANIZER v2.0 - REQUIREMENTS
+# ═══════════════════════════════════════════════════════════════════════════
+
+# ─── CORE DEPENDENCIES (Required) ───
+torch>=2.0.0
+torchvision>=0.15.0
+ftfy>=6.0.0
+regex>=2022.1.18
+tqdm>=4.65.0
+
+# CLIP (from GitHub)
+# Install with: pip install git+https://github.com/openai/CLIP.git
+
+# Video/Image Processing
+opencv-python>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0
+
+# ─── EXTENDED FEATURES (Optional but recommended) ───
+
+# Export Features
+pandas>=2.0.0              # Excel export
+openpyxl>=3.1.0           # Excel writer
+reportlab>=4.0.0          # PDF export
+
+# Notifications
+plyer>=2.1.0              # Cross-platform notifications
+
+# Database (built-in sqlite3, no install needed)
+
+# ─── ADVANCED FEATURES (Optional) ───
+
+# API REST
+fastapi>=0.104.0          # REST API framework
+uvicorn>=0.24.0           # ASGI server
+pydantic>=2.0.0           # Data validation
+
+# Dashboard Web
+flask>=3.0.0              # Web framework
+flask-cors>=4.0.0         # CORS support
+jinja2>=3.1.0             # Templates
+
+# ML Fine-tuning (Advanced)
+transformers>=4.35.0      # HuggingFace transformers
+datasets>=2.15.0          # Dataset utilities
+accelerate>=0.25.0        # Training optimization
+
+# Audio Analysis (Optional)
+openai-whisper>=20230918  # Audio transcription
+librosa>=0.10.0           # Audio analysis
+soundfile>=0.12.0         # Audio I/O
+
+# ─── INSTALLATION INSTRUCTIONS ───
+
+# BASIC INSTALL (minimum required):
+# pip install torch torchvision opencv-python pillow numpy tqdm ftfy regex
+# pip install git+https://github.com/openai/CLIP.git
+
+# EXTENDED INSTALL (all features):
+# pip install -r requirements_v2.txt
+# pip install git+https://github.com/openai/CLIP.git
+
+# DEVELOPMENT INSTALL:
+# pip install -r requirements_v2.txt
+# pip install pytest black flake8 mypy
+
+# ─── SYSTEM REQUIREMENTS ───
+# Python: 3.8+
+# RAM: 4GB minimum, 8GB+ recommended
+# GPU: Optional (CUDA-capable for faster processing)
+# Disk: 2GB+ free space
+
+# ─── NOTES ───
+# - FFmpeg required for video processing (system-level install)
+#   macOS: brew install ffmpeg
+#   Ubuntu: sudo apt install ffmpeg
+#   Windows: https://ffmpeg.org/download.html
+#
+# - For GPU acceleration, install CUDA toolkit:
+#   https://developer.nvidia.com/cuda-downloads
+#
+# - For best performance, use conda environment:
+#   conda create -n videoorg python=3.10
+#   conda activate videoorg
+#   pip install -r requirements_v2.txt
